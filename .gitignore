@@ -1,0 +1,17 @@
+# 防止 vault 文件误入
+.git vault-parent
+
+# OS / macOS
+.DS_Store
+.Trashes
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 如果有 node_modules（本书不需要）
+node_modules/
+
+# macOS 资源 fork
+._*
